@@ -28,4 +28,3 @@
 
 - 🌐 Portfolio: https://shimuldey.vercel.app/
 - 💼 LinkedIn: https://www.linkedin.com/in/shimuldey/
-- ✉️ shimuldeycs@gmail.com
